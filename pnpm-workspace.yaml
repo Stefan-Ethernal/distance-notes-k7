@@ -1,0 +1,4 @@
+# Dependency install scripts: only the ones that are needed may run.
+allowBuilds:
+  '@prisma/engines': true
+  prisma: true

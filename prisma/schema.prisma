@@ -1,0 +1,20 @@
+generator client {
+  provider            = "prisma-client"
+  output              = "../src/server/generated"
+  moduleFormat        = "esm"
+  importFileExtension = "js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Conversion {
+  id        Int      @id @default(autoincrement())
+  /// Exactly as entered; the API validates the format.
+  km        String   @db.VarChar(9)
+  miles     Decimal  @db.Decimal(8, 2)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@map("conversion")
+}

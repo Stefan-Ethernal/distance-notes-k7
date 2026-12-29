@@ -1,0 +1,138 @@
+:root {
+  color: #1c2733;
+  background: #f3f5f7;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+}
+
+main {
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 2rem;
+  background: #fff;
+  border: 1px solid #d9dfe5;
+  border-radius: 0.75rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.125rem;
+}
+
+p {
+  margin: 0;
+}
+
+.intro {
+  margin: 0.25rem 0 1.5rem;
+}
+
+.intro,
+.muted,
+time {
+  color: #566473;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+input,
+button {
+  font: inherit;
+  padding: 0.625rem 0.875rem;
+  border-radius: 0.5rem;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #7a8896;
+}
+
+input[aria-invalid='true'] {
+  border-color: #b3261e;
+}
+
+button {
+  border: 0;
+  color: #fff;
+  background: #0b5c8a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #084869;
+}
+
+button:disabled {
+  opacity: 0.6;
+}
+
+:focus-visible {
+  outline: 3px solid #6bb3dc;
+  outline-offset: 2px;
+}
+
+.link {
+  padding: 0;
+  color: inherit;
+  background: none;
+  text-decoration: underline;
+}
+
+.error {
+  color: #b3261e;
+}
+
+form .error {
+  margin-top: 0.375rem;
+}
+
+.result {
+  display: block;
+  min-height: 2.25rem;
+  margin-top: 0.75rem;
+  font-size: 1.5rem;
+}
+
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid #e6eaee;
+}
+
+time {
+  font-size: 0.875rem;
+}

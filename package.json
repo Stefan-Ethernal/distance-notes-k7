@@ -1,0 +1,45 @@
+{
+  "name": "distance-notes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "generate": "prisma generate",
+    "db:reset": "prisma migrate deploy && prisma db execute --file prisma/empty.sql",
+    "build:server": "prisma generate && tsc -p tsconfig.server.json",
+    "build:web": "vite build",
+    "build": "pnpm build:server && pnpm build:web",
+    "start": "pnpm build && node dist/server/main.js",
+    "dev:web": "vite",
+    "typecheck": "prisma generate && tsc -p tsconfig.server.json --noEmit && tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@nestjs/common": "12.7.6",
+    "@nestjs/core": "12.7.6",
+    "@nestjs/platform-express": "12.7.6",
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/express": "5.0.6",
+    "@types/node": "^24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "prisma": "7.10.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}
